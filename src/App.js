@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-vars */
 import { useState, useRef, useEffect } from "react";
 
-const ANTHROPIC_KEY = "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";
+const ANTHROPIC_KEY = process.env.REACT_APP_ANTHROPIC_KEY || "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";
 
 async function askClaude(systemPrompt, userMessage) {
   const res = await fetch("https://api.anthropic.com/v1/messages", {
